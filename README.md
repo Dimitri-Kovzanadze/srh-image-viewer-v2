@@ -21,8 +21,8 @@ First, you need to get the project code running on your local machine.
 Open your terminal or Git client and clone the project repository to your computer.
 
 ```bash
-git clone https://github.com/guijoe/srh-image-viewer.git
-cd srh-image-viewer
+git clone https://github.com/guijoe/srh-image-viewer-v2.git
+cd srh-image-viewer-v2
 ```
 
 ### 1.2. Create a Virtual Environment
